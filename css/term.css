@@ -855,3 +855,18 @@ h1, h2, h3, h4, h5, h6 {
 .button:hover {
     text-decoration: none;
 }
+
+.typewriter::after {
+    content: "|";
+    margin-left: 2px;
+    animation: blink 0.8s infinite;
+}
+
+.typewriter.typed-done::after {
+    display: none;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
