@@ -1,5 +1,5 @@
 function typeWriter(element, options = {}) {
-    const speed = Number(element.dataset.speed) || options.speed || 45;
+    const speed = Number(element.dataset.speed) || options.speed || 60;
     const startDelay = Number(element.dataset.delay) || options.delay || 0;
 
     const sourceNodes = Array.from(element.childNodes);
