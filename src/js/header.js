@@ -10,9 +10,9 @@ class SiteHeader extends HTMLElement {
                     <a href="/">Jannick.Me</a>
                     <ul id="nav-menu">
                         <li><a href="/" class="nav-link">Start</a></li>
-                        <li><a href="/site/projects" class="nav-link">Projects</a></li>
-                        <li><a href="/site/about" class="nav-link">About</a></li>
-                        <li><a href="/site/contact" class="nav-link">Contact</a></li>
+                        <li><a href="/site/projects/" class="nav-link">Projects</a></li>
+                        <li><a href="/site/about/" class="nav-link">About</a></li>
+                        <li><a href="/site/contact/" class="nav-link">Contact</a></li>
                         <li><button id="theme-toggle" aria-label="Toggle theme">Toggle theme</button></li>
                     </ul>
                 </nav>
