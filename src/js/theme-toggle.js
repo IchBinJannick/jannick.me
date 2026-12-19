@@ -1,18 +1,9 @@
 export default function toggleMode() {
-    // when clicking button:
-        // read current state
-        const currentTheme = localStorage.getItem("theme");
-        if (currentTheme) {
-            // determine new state (opposite or next cyclic state)
-            let nextTheme = "dark";
-            if (currentTheme === "dark") {
-            nextTheme = "light";
-            }
-            // setAttribute
-            document.documentElement.setAttribute("data-theme", nextTheme);
-            // safe in localStorage
-            localStorage.setItem("theme", nextTheme);
-            // change Button design
-        //location.reload();  
-        }     
+    const root = document.documentElement;
+    // read current state
+    const current = root.getAttribute("data-theme") ?? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    const nextTheme = current === "dark" ? "light" : "dark";
+
+    root.setAttribute("data-theme", nextTheme);
+    localStorage.setItem("theme", nextTheme);      
 }
