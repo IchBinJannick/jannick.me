@@ -23,5 +23,8 @@
   "homepage": "https://github.com/IchBinJannick/jannick.me#readme",
   "devDependencies": {
     "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.1"
   }
 }
