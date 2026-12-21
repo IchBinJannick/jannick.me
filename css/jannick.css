@@ -1,0 +1,50 @@
+/*
+Based on term.css of eshlox (MIT License)
+https://github.com/eshlox/termcss
+Huge shoutout <3
+*/
+
+@import "@eshlox/termcss";
+
+/*My Own Stuff*/
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h3 {
+    margin: 0;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--t-accent);
+    color: var(--t-bg);
+    border: 0;
+    padding: .25em .5em;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    text-decoration: none;
+}
+
+.typewriter::after {
+    content: "|";
+    margin-left: 2px;
+    animation: blink 0.8s infinite;
+}
+
+.typewriter.typed-done::after {
+    display: none;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}

@@ -23,5 +23,9 @@
   "homepage": "https://github.com/IchBinJannick/jannick.me#readme",
   "devDependencies": {
     "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@eshlox/termcss": "^0.1.1",
+    "@fontsource/jetbrains-mono": "^5.3.1"
   }
 }
